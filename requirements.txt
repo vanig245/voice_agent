@@ -1,0 +1,11 @@
+langgraph
+langchain-core
+langchain-groq
+langchain-community
+fastembed
+langsmith
+psycopg[binary]
+pymongo
+pydantic
+python-dotenv
+pytest
