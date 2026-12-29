@@ -1,0 +1,114 @@
+{
+    "technicians": [
+     {
+      "id": "T1",
+      "name": "Mohan"
+     },
+     {
+      "id": "T2",
+      "name": "Salima"
+     },
+     {
+      "id": "T3",
+      "name": "Gurpreet"
+     }
+    ],
+    "visits": [
+     {
+      "visit_id": "V01",
+      "customer_id": "C01",
+      "name": "Asha",
+      "appliance": "AC",
+      "slot": "morning"
+     },
+     {
+      "visit_id": "V02",
+      "customer_id": "C02",
+      "name": "Ravi",
+      "appliance": "Fridge",
+      "slot": "morning"
+     },
+     {
+      "visit_id": "V03",
+      "customer_id": "C03",
+      "name": "Meena",
+      "appliance": "Washing machine",
+      "slot": "midday"
+     },
+     {
+      "visit_id": "V04",
+      "customer_id": "C04",
+      "name": "Imran",
+      "appliance": "Geyser",
+      "slot": "midday"
+     },
+     {
+      "visit_id": "V05",
+      "customer_id": "C05",
+      "name": "Sunita",
+      "appliance": "Microwave",
+      "slot": "midday"
+     },
+     {
+      "visit_id": "V06",
+      "customer_id": "C06",
+      "name": "Karan",
+      "appliance": "Fridge",
+      "slot": "morning"
+     },
+     {
+      "visit_id": "V07",
+      "customer_id": "C07",
+      "name": "Neha",
+      "appliance": "AC",
+      "slot": "afternoon"
+     },
+     {
+      "visit_id": "V08",
+      "customer_id": "C08",
+      "name": "Joseph",
+      "appliance": "Washing machine",
+      "slot": "evening"
+     },
+     {
+      "visit_id": "V09",
+      "customer_id": "C09",
+      "name": "Farah",
+      "appliance": "TV",
+      "slot": "afternoon"
+     },
+     {
+      "visit_id": "V10",
+      "customer_id": "C10",
+      "name": "Vikram",
+      "appliance": "AC",
+      "slot": "evening"
+     }
+    ],
+    "waiting_list": [
+     {
+      "customer_id": "C11",
+      "name": "Divya",
+      "appliance": "AC",
+      "slot": "midday"
+     },
+     {
+      "customer_id": "C12",
+      "name": "Arjun",
+      "appliance": "Fridge",
+      "slot": "afternoon"
+     },
+     {
+      "customer_id": "C13",
+      "name": "Pooja",
+      "appliance": "Geyser",
+      "slot": "evening"
+     },
+     {
+      "customer_id": "C14",
+      "name": "Sameer",
+      "appliance": "TV",
+      "slot": "morning"
+     }
+    ]
+   }
